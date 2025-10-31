@@ -1,0 +1,49 @@
+body{
+    color:aliceblue;
+    background-color: pink;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+   align-content: center;
+   height: 100vh;
+}
+
+h1{
+    font-size: 22px;
+    display: flex;
+    text-align: center;
+}
+
+#visor{
+    background-color: transparent;
+    border-color: palevioletred;
+    padding: 5px;
+    margin-bottom: 10px;
+    text-align: center;
+    border-radius: 5px;
+}
+
+#calculadora{
+    background-color: rgb(224, 166, 166);
+    border-radius: 10px;
+    margin: 10px;
+    padding: 10px;
+    box-shadow: 0px 0px 20px rgba(0,0,0,0.4);
+}
+
+button{
+    margin: 4px;
+    height: 40px;
+    width: 40px;
+    font-size: 18px;
+    border-radius: 6px;
+    border: none;
+    background-color: white;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+#botaosozinho{
+   width: 200px;
+}
